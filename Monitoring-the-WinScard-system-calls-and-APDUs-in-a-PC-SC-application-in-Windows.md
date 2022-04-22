@@ -56,7 +56,7 @@ _winscard.dll_ internally communicates with the PC/SC service, which in turn com
 ![image2](https://user-images.githubusercontent.com/44880/164785457-b6cb0f68-adc0-4e96-88e5-33d5b4e6683d.png)
 3. Now you will see the WinSCard API calls in the monitor log window:  
 ![image5](https://user-images.githubusercontent.com/44880/164785542-b9420249-5112-465d-b9a3-08060b759869.png)
-4. You can examine the call parameters in the _Parameters_ window, note that the send and receive buffers can be expanded and examined as well:  
+4. You can examine the call parameters in the _Parameters_ window, note that the `SCardTransmit` send and receive buffers can be expanded and examined as well:  
 ![image4](https://user-images.githubusercontent.com/44880/164785588-800ca3fa-a360-4e93-9032-c0adf457a17a.png)
 5. When you click on the buffer field, it will be loaded into the _Hex buffer_ window, where you can see the buffer bytes in hexadecimal, copy and save the contents:  
 ![image3](https://user-images.githubusercontent.com/44880/164785633-a9a316c4-df95-490a-929b-ea6fb4a8f81a.png)
