@@ -52,6 +52,7 @@ _winscard.dll_ internally communicates with the PC/SC service, which in turn com
 1. Launch API Monitor, search for WinSCard in the _API Filter_ window and select all function calls:  
 ![image1](https://user-images.githubusercontent.com/44880/164785336-7a69fd7e-3d38-472f-9b46-ddd16a350a7a.png)
     - Note that you have launch either the 32-bit or 64-bit version of API Monitor to monitor 32-bit or 64-bit applications respectively.
+    - Note that monitoring **Firefox version 99** fails with message "failed to load module in target process", however, monitoring Firefox version 93 succeeds.
 2. Launch the smart card application you want to monitor, find it from the _Running Processes_ window you want to monitor, right-click on it and choose _Start Monitoring_:  
 ![image2](https://user-images.githubusercontent.com/44880/164785457-b6cb0f68-adc0-4e96-88e5-33d5b4e6683d.png)
 3. Now you will see the WinSCard API calls in the monitor log window:  
