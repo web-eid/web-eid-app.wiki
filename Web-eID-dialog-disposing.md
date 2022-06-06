@@ -1,6 +1,6 @@
 TODO: Add a diagram that depicts the call and event chains that cause the Web eID dialog to be disposed and deleted.
 
-There are a number of different scenarios that cause the disposal:
+Dialog disposal is quite complex as there are a number of different scenarios that cause the disposal:
 
 1. retriable error occurs, user clicks Retry,
 2. fatal error occurs,
