@@ -9,4 +9,4 @@ Dialog disposal is quite complex as there are a number of different scenarios th
 5. user clicks Cancel on the PIN pad (window destroyed → controller exit),
 6. user clicks OK on the PIN pad (window destroyed → controller exit).
 
-Connecting window destroyed signal to controller exit slot assures that the window has been properly disposed when the controller exits.
+Connecting the window destroyed signal to the controller exit slot assures that the window has been properly disposed when the controller exits.
