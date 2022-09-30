@@ -1,3 +1,3 @@
 - [Monitoring the WinScard system calls and APDUs in a PC/SC application in Windows](Monitoring-the-WinScard-system-calls-and-APDUs-in-a-PCSC-application-in-Windows)
 - [Web eID dialog disposing](Web-eID-dialog-disposing)
-- [Building and running in Windows](Building-and-running-in-Windows)
+- [Building and running in Windows using Visual Studio](Building-and-running-in-Windows-using-Visual-Studio)
