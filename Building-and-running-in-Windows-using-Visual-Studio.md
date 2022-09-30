@@ -26,7 +26,7 @@ Open a Git Bash (or any other) shell in the `out/build/x64-Debug/src/app` direct
 Finally, to specify program arguments during debugging, proceed as described [here](https://devblogs.microsoft.com/cppblog/cmake-support-in-visual-studio/#debug-code):
 
 - Select _Debug_ > _Debug and launch settings for web-eid_ from the Visual Studio main menu
-- Add the `args` line to the JSON file:
+- Add the `args` line to the JSON file (note the double quoting of JSON-in-JSON):
     ```json
       "name": "web-eid.exe (src\\app\\web-eid.exe) with arguments",
       "args": ["-c get-signing-certificate \"{\\\"origin\\\": \\\"https://web-eid.eu\\\"}\""]
