@@ -28,6 +28,6 @@ Finally, to specify program arguments during debugging, proceed as described [he
 - Select _Debug_ > _Debug and launch settings for web-eid_ from the Visual Studio main menu
 - Add the `args` line to the JSON file:
     ```json
-      "name": "web-eid.exe (src\\app\\web-eid.exe)",
+      "name": "web-eid.exe (src\\app\\web-eid.exe) with arguments",
       "args": ["-c get-signing-certificate \"{\\\"origin\\\": \\\"https://web-eid.eu\\\"}\""]
     ```
