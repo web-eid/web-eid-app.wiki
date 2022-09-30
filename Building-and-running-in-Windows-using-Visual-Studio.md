@@ -29,5 +29,5 @@ Finally, to specify program arguments during debugging, proceed as described [he
 - Add the `args` line to the JSON file:
     ```json
       "name": "web-eid.exe (src\\app\\web-eid.exe)",
-      "args": ["-c get-signing-certificate \"{\\\"origin\\\": \\\"https://foo.ee\\\"}\""]
+      "args": ["-c get-signing-certificate \"{\\\"origin\\\": \\\"https://web-eid.eu\\\"}\""]
     ```
