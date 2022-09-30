@@ -16,9 +16,7 @@ Additionally, CMake needs to know the location of the Qt installation. Proceed a
       ]
     ```
 
-Next, to debug or run the application, the Qt DLLs need to be copied to the output folder as described [here](https://codeschnipsel.org/deploy-qt6-dlls-on-build-time-win-cmake/).
-
-Open a Git Bash (or any other) shell in the `out/build/x64-Debug/src/app` directory and run  
+Next, to debug or run the application, the Qt DLLs need to be copied to the output folder as described [here](https://codeschnipsel.org/deploy-qt6-dlls-on-build-time-win-cmake/). Open a Git Bash (or any other) shell in the `out/build/x64-Debug/src/app` directory and run  
 ```sh
 /c/Qt/6.2.4/msvc2019_64/bin/windeployqt.exe web-eid.exe --dir .
 ```
