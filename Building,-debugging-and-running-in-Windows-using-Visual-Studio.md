@@ -29,3 +29,7 @@ Finally, to specify program arguments during debugging, proceed as described [he
       "name": "web-eid.exe (src\\app\\web-eid.exe) with arguments",
       "args": ["-c get-signing-certificate \"{\\\"origin\\\": \\\"https://web-eid.eu\\\"}\""]
     ```
+    - or, to test signing:
+      ```json
+        "args": ["-c sign \"{\\\"origin\\\": \\\"https://web-eid.eu\\\", \\\"hash\\\": \\\"eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4\\\", \\\"hashFunction\\\": \\\"SHA-384\\\", \\\"certificate\\\": \\\"<base64-encoded signing certificate>\\\"}\""]
+      ```
